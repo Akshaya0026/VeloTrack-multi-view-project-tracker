@@ -1,4 +1,3 @@
-import React from 'react';
 
 import { useUrlFilterSync } from '../../hooks/useUrlFilterSync';
 import { MultiSelect } from '../ui/MultiSelect';

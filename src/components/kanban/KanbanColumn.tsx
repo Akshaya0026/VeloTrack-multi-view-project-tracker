@@ -1,4 +1,3 @@
-import React from 'react';
 import type { Status, Task } from '../../types';
 
 import { TaskCard } from './TaskCard';
