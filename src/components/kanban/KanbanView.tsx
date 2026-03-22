@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import type { Status } from '../../types';
+
 import { KANBAN_COLUMNS } from '../../types';
 import { useTaskStore, applyFilters } from '../../store/useTaskStore';
 import { KanbanColumn } from './KanbanColumn';

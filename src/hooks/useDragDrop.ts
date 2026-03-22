@@ -1,4 +1,4 @@
-import { useRef, useCallback, useEffect } from 'react';
+import { useRef, useCallback } from 'react';
 import { create } from 'zustand';
 import type { Task, Status } from '../types';
 import { useTaskStore } from '../store/useTaskStore';

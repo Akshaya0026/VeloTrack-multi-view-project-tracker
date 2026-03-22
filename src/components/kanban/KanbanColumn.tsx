@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Status, Task } from '../../types';
-import { STATUS_CONFIG } from '../../types';
+
 import { TaskCard } from './TaskCard';
 import { EmptyState } from '../ui/EmptyState';
 
@@ -32,8 +32,8 @@ export const KanbanColumn: React.FC<KanbanColumnProps> = ({
         <div
             data-column-id={columnId}
             className={`flex flex-col flex-shrink-0 w-72 rounded-2xl border transition-all duration-200 ${isDropTarget
-                    ? 'border-blue-500/60 bg-blue-500/5 shadow-lg shadow-blue-500/10'
-                    : 'border-slate-700/50 bg-slate-800/30'
+                ? 'border-blue-500/60 bg-blue-500/5 shadow-lg shadow-blue-500/10'
+                : 'border-slate-700/50 bg-slate-800/30'
                 }`}
         >
             {/* Column header */}

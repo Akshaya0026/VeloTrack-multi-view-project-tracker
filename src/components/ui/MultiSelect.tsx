@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 
 interface MultiSelectProps<T extends string> {
     label: string;
@@ -36,8 +36,8 @@ export function MultiSelect<T extends string>({ label, options, selected, onChan
             <button
                 onClick={() => setOpen(o => !o)}
                 className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 border ${hasSelection
-                        ? 'bg-blue-600/20 border-blue-500/50 text-blue-300'
-                        : 'bg-slate-800/60 border-slate-700/50 text-slate-300 hover:bg-slate-700/60 hover:text-white'
+                    ? 'bg-blue-600/20 border-blue-500/50 text-blue-300'
+                    : 'bg-slate-800/60 border-slate-700/50 text-slate-300 hover:bg-slate-700/60 hover:text-white'
                     }`}
             >
                 <span>{label}</span>

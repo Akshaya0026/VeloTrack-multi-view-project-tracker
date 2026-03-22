@@ -1,4 +1,4 @@
-import { useEffect, useCallback } from 'react';
+import { useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useTaskStore } from '../store/useTaskStore';
 import type { FilterState, Priority, Status } from '../types';

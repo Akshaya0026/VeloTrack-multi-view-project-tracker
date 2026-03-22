@@ -1,5 +1,5 @@
 import React from 'react';
-import { useTaskStore } from '../../store/useTaskStore';
+
 import { useUrlFilterSync } from '../../hooks/useUrlFilterSync';
 import { MultiSelect } from '../ui/MultiSelect';
 import { USERS } from '../../data/seed';
