@@ -2,8 +2,6 @@
 
 A fully functional project management UI built for the **Velozity Global Solutions Front-End Developer Assessment**.
 
-## Live Demo
-> Deploy to Vercel: connect your GitHub repo to Vercel (free tier).
 
 ---
 
